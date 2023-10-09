@@ -51,7 +51,7 @@ You will need to do this every time you upgrade HA.
 apk --no-cache add iproute2 tcpdump
 ```
 
-## Backround
+## Background
 
 Thread is designed for consumer networks and to be plug and play. This is in tension with most "advanced" users who have "Professional" or "Enterprise" grade home networks.
 
